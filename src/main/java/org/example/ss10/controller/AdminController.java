@@ -16,18 +16,14 @@ import org.springframework.web.servlet.mvc.support.RedirectAttributes;
 import java.io.File;
 import java.io.IOException;
 
-/**
- * Controller quản lý Admin (REQ-A01, REQ-A02)
- * Kiểm tra session login (SS09) trước khi cho truy cập
- */
+
 @Controller
 @RequestMapping("/admin")
 public class AdminController {
 
     // Đường dẫn lưu ảnh upload (giống pattern SS07)
-    // TODO: Điều chỉnh đường dẫn phù hợp với máy của bạn
     private static final String UPLOAD_DIR =
-            "D:\\Java Web\\HN_K24_CNTT1_JAVA_WEB_APPLICATION-\\ss10\\src\\main\\webapp\\images\\";
+            "D:\\JavaWeb App\\PTIT_CNTT1_IT210_Sessions\\PTIT_CNTT1_IT210_Session10_Thuchanh\\src\\main\\webapp\\images\\";
 
     // Kiểm tra đã đăng nhập Admin chưa
     private boolean isAdmin(HttpSession session) {
@@ -43,8 +39,7 @@ public class AdminController {
         }
         model.addAttribute("totalEquipment", DataStore.equipmentList.size());
         model.addAttribute("totalRequests", DataStore.borrowRequests.size());
-        model.addAttribute("pendingRequests",
-                DataStore.borrowRequests.stream()
+        model.addAttribute("pendingRequests", DataStore.borrowRequests.stream()
                         .filter(r -> "PENDING".equals(r.getStatus())).count());
         return "admin/dashboard";
     }
@@ -101,7 +96,7 @@ public class AdminController {
             }
         }
 
-        // Chuyển DTO → Model (SS07 pattern)
+        // Chuyển DTO --> Model (SS07 pattern)
         Equipment newEquipment = new Equipment(
                 DataStore.getNextEquipmentId(),
                 dto.getName(),

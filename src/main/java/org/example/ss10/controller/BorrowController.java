@@ -13,10 +13,7 @@ import org.springframework.web.servlet.mvc.support.RedirectAttributes;
 
 import java.time.LocalDateTime;
 
-/**
- * Controller xử lý form đăng ký mượn thiết bị (REQ-S02)
- * Kết hợp: @ModelAttribute (SS07) + @Valid + BindingResult (SS08) + RedirectAttributes (SS09 Bonus)
- */
+
 @Controller
 @RequestMapping("/borrow")
 public class BorrowController {
@@ -98,7 +95,7 @@ public class BorrowController {
 
         // Bonus 2: Flash Attribute - hiện thông báo thành công sau redirect
         redirectAttributes.addFlashAttribute("successMessage",
-                "🎉 Đăng ký mượn \"" + equipment.getName() + "\" thành công! Mã yêu cầu: #" + newRequest.getId());
+                " Đăng ký mượn \"" + equipment.getName() + "\" thành công! Mã yêu cầu: #" + newRequest.getId());
 
         return "redirect:/";
     }

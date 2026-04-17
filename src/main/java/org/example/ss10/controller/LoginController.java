@@ -7,10 +7,7 @@ import org.springframework.ui.Model;
 import org.springframework.web.bind.annotation.*;
 import org.springframework.web.bind.support.SessionStatus;
 
-/**
- * Controller đăng nhập/đăng xuất
- * Sử dụng @SessionAttributes (SS09) để lưu thông tin user
- */
+
 @Controller
 @RequestMapping
 @SessionAttributes("loginUser") // SS09: tự động lưu vào Session

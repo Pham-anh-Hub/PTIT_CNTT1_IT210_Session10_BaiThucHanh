@@ -53,7 +53,7 @@ public class AppConfig implements WebMvcConfigurer {
     @Override
     public void addResourceHandlers(ResourceHandlerRegistry registry) {
         // Serve ảnh thiết bị từ folder webapp/images/
-        String uploadPath = "D:\\Java Web\\HN_K24_CNTT1_JAVA_WEB_APPLICATION-\\ss10\\src\\main\\webapp\\images\\";
+        String uploadPath = "D:\\JavaWeb App\\PTIT_CNTT1_IT210_Sessions\\PTIT_CNTT1_IT210_Session10_Thuchanh\\src\\main\\webapp\\images\\";
         registry.addResourceHandler("/images/**")
                 .addResourceLocations("file:" + uploadPath);
 

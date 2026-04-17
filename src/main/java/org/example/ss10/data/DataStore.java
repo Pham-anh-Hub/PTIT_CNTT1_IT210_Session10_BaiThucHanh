@@ -62,7 +62,7 @@ public class DataStore {
             new BorrowRequest(2L, 3L, "Arduino Uno R3",
                     "Lê Phú Toàn", "B24STCN101", "lephutoan@gmail.com",
                     3, LocalDate.of(2026, 2, 5), LocalDate.of(2026, 3, 5),
-                    "Nhóm em cần Arduino để thực hành môn IoT, làm project cảm biến nhiệt độ",
+                    "Nhóm em cần thi để thực hành môn IoT, làm project cảm biến nhiệt độ",
                     LocalDateTime.of(2026, 2, 1, 14, 15), "APPROVED"),
             // 4 yêu cầu đang chờ duyệt
             new BorrowRequest(3L, 8L, "Phòng Lab A101",
@@ -71,7 +71,7 @@ public class DataStore {
                     "Đăng ký phòng Lab để ôn tập nhóm chuẩn bị thi cuối kỳ môn Cơ sở dữ liệu",
                     LocalDateTime.of(2026, 4, 15, 10, 0), "PENDING"),
             new BorrowRequest(4L, 6L, "Webcam Logitech C920",
-                    "Trần Đang Việt", "B24STCN103", "trandangviet@gmail.com",
+                    "Trần Đăng Việt", "B24STCN103", "trandangviet@gmail.com",
                     1, LocalDate.of(2026, 4, 22), LocalDate.of(2026, 5, 10),
                     "Cần webcam để quay video thuyết trình bài tập lớn môn Kỹ năng mềm",
                     LocalDateTime.of(2026, 4, 16, 8, 45), "PENDING"),
@@ -92,7 +92,7 @@ public class DataStore {
             new User(1L, "Admin Lab CNTT", "admin", "123456", "ADMIN")
     ));
 
-    // ======== UTILITY METHODS ========
+
 
     // Tìm thiết bị theo ID
     public static Equipment findEquipmentById(Long id) {
